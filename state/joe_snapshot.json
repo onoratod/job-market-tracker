@@ -7,7 +7,7 @@
    "last_seen": "2026-12-02"
   },
   "joe": {
-   "count": 830,
+   "count": 821,
    "last_seen": "2026-12-02"
   }
  },
@@ -771,16 +771,6 @@
    "posted": "2026-10-16",
    "title": "Harvard University Environmental Fellows Program",
    "inst": "Harvard University"
-  },
-  "joe:111478305": {
-   "fingerprint": "af3231f8626792f9",
-   "src": "joe",
-   "first_seen": "2026-10-22",
-   "last_seen": "2026-12-02",
-   "deadline": "2026-12-01",
-   "posted": "2026-10-22",
-   "title": "Shorenstein Postdoctoral Fellowship on Contemporary Asia 2027-2028",
-   "inst": "Stanford University"
   },
   "joe:111478471": {
    "fingerprint": "b0836065c22a5095",
@@ -2849,16 +2839,6 @@
    "st": "",
    "city": "Cerdanyola del Vall\u00e9s (Bellaterra)",
    "start": ""
-  },
-  "joe:111478336": {
-   "fingerprint": "5e88c0927d589bd4",
-   "src": "joe",
-   "first_seen": "2026-10-21",
-   "last_seen": "2026-12-02",
-   "deadline": "2026-11-30",
-   "posted": "2026-10-21",
-   "title": "Postdoc with Tenure Option, Social Insurance",
-   "inst": "ZEW \u2013 Leibniz Centre for European Economic Research"
   },
   "ejm:13022": {
    "fingerprint": "6c384e770f92486f",
@@ -5062,16 +5042,6 @@
    "city": "na",
    "start": ""
   },
-  "joe:111478575": {
-   "fingerprint": "2f30be3af2bf82d7",
-   "src": "joe",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
-   "deadline": "2026-11-30",
-   "posted": "2026-11-16",
-   "title": "Professor(s)/ Associate Professor(s)/ Assistant Professor(s)",
-   "inst": "The Chinese University of Hong Kong"
-  },
   "joe:111478219": {
    "fingerprint": "f864f094f525a8cd",
    "src": "joe",
@@ -5307,16 +5277,6 @@
    "posted": "2026-10-09",
    "title": "Research Fellow",
    "inst": "Korea Economic Research Institute (KERI)"
-  },
-  "joe:111478383": {
-   "fingerprint": "84d55878a33dd7c4",
-   "src": "joe",
-   "first_seen": "2026-11-01",
-   "last_seen": "2026-12-02",
-   "deadline": "2026-11-30",
-   "posted": "2026-11-01",
-   "title": "Associate Fellow",
-   "inst": "Korea Information Society Development Institute(KISDI)"
   },
   "joe:111478109": {
    "fingerprint": "dc758221de481f71",
@@ -5959,16 +5919,6 @@
    "posted": "2026-09-08",
    "title": "Postdoctoral Research Associate - Public Economics",
    "inst": "Princeton University"
-  },
-  "joe:111478306": {
-   "fingerprint": "d71d11549e760722",
-   "src": "joe",
-   "first_seen": "2026-10-22",
-   "last_seen": "2026-12-02",
-   "deadline": "2026-12-01",
-   "posted": "2026-10-22",
-   "title": "Asia Health Policy Postdoctoral Fellow, 2027-2028",
-   "inst": "Stanford University"
   },
   "joe:111478611": {
    "fingerprint": "8a4d6ae8b78e7893",
@@ -8124,16 +8074,6 @@
    "title": "Postdoctoral Scholar",
    "inst": "Stanford University"
   },
-  "joe:111478367": {
-   "fingerprint": "23e73e21d9fa7539",
-   "src": "joe",
-   "first_seen": "2026-10-27",
-   "last_seen": "2026-12-02",
-   "deadline": "2026-12-01",
-   "posted": "2026-10-27",
-   "title": "Postdoctoral Fellowship",
-   "inst": "Stanford University"
-  },
   "joe:111478351": {
    "fingerprint": "fdbbd5130c73f4e9",
    "src": "joe",
@@ -8964,16 +8904,6 @@
    "title": "Assistant Professor - Business Analytics",
    "inst": "Southern Illinois University at Carbondale"
   },
-  "joe:111478307": {
-   "fingerprint": "ad400f59e46d8c97",
-   "src": "joe",
-   "first_seen": "2026-10-22",
-   "last_seen": "2026-12-02",
-   "deadline": "2026-12-01",
-   "posted": "2026-10-22",
-   "title": "Assistant Professor - Economics",
-   "inst": "Southern Illinois University at Carbondale"
-  },
   "joe:111478363": {
    "fingerprint": "cbdaf9c0da1d5b5f",
    "src": "joe",
@@ -9623,16 +9553,6 @@
    "posted": "2026-10-15",
    "title": "Economist / Senior Economist",
    "inst": "Federal Reserve Bank of Dallas"
-  },
-  "joe:111478077": {
-   "fingerprint": "e192c34f9e1f7405",
-   "src": "joe",
-   "first_seen": "2026-10-06",
-   "last_seen": "2026-12-02",
-   "deadline": "2026-12-01",
-   "posted": "2026-10-06",
-   "title": "Economist",
-   "inst": "Federal Reserve Bank of Kansas City"
   },
   "joe:111478590": {
    "fingerprint": "42f7bc3d0f66a5da",
@@ -11895,16 +11815,6 @@
    "st": "",
    "city": "Roma",
    "start": ""
-  },
-  "joe:111478215": {
-   "fingerprint": "667ec37274e51816",
-   "src": "joe",
-   "first_seen": "2026-10-16",
-   "last_seen": "2026-12-02",
-   "deadline": "2026-12-01",
-   "posted": "2026-10-16",
-   "title": "Full Professor (chair) in Climate and Environmental Economics",
-   "inst": "Technical University of Denmark"
   },
   "ejm:13078": {
    "fingerprint": "2a45f16150cf619b",

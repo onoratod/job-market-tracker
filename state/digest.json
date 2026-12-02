@@ -4,698 +4,86 @@
  "first_pull": {},
  "unavailable": [],
  "counts": {
-  "total": 1092,
-  "new": 11,
-  "changed": 4,
-  "withdrawn": 53,
+  "total": 1083,
+  "new": 0,
+  "changed": 0,
+  "withdrawn": 9,
   "closing_soon": 133
  },
- "new": [
-  {
-   "id": "joe:111478593",
-   "inst": "University of California, Santa Barbara",
-   "title": "Postdoctoral Researcher",
-   "unit": "Environmental Markets Lab",
-   "track": "Postdoc/Visiting",
-   "dl": "2026-12-09",
-   "days": 7,
-   "posted": "2026-12-01",
-   "f": 3,
-   "g": 1,
-   "flag": "check",
-   "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478593"
-  },
-  {
-   "id": "joe:111478655",
-   "inst": "New York University",
-   "title": "Assistant Professor of Economics (Full-Time, Tenure Track)",
-   "unit": "Economics",
-   "track": "Academic TT",
-   "dl": "2026-12-15",
-   "days": 13,
-   "posted": "2026-12-01",
-   "f": 1,
-   "g": 1,
-   "flag": "",
-   "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478655"
-  },
-  {
-   "id": "joe:111478624",
-   "inst": "Zhongnan University of Economics and Law (ZUEL)",
-   "title": "Assistant Professor, Associate Professor, and Full Professor,",
-   "unit": "Wenlan School of Business",
-   "track": "Academic TT",
-   "dl": "2026-12-18",
-   "days": 16,
-   "posted": "2026-12-01",
-   "f": 2,
-   "g": 4,
-   "flag": "",
-   "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478624"
-  },
-  {
-   "id": "joe:111478677",
-   "inst": "University of International Business and Economics",
-   "title": "Assistant Professors",
-   "unit": "Research Institute for Global Value Chains",
-   "track": "Academic TT",
-   "dl": "2026-12-20",
-   "days": 18,
-   "posted": "2026-12-01",
-   "f": 3,
-   "g": 4,
-   "flag": "check",
-   "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478677"
-  },
-  {
-   "id": "ejm:13073",
-   "inst": "New York University Shanghai",
-   "title": "Tenured/Tenure-Track Position in Economics",
-   "unit": "Various departments",
-   "track": "Academic TT",
-   "dl": "2026-12-31",
-   "days": 29,
-   "posted": "2026-12-01",
-   "f": 1,
-   "g": 4,
-   "flag": "",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/13073"
-  },
-  {
-   "id": "ejm:13093",
-   "inst": "London School of Economics and Political Science",
-   "title": "Stone Centre Assistant Professorial Research Fellow",
-   "unit": "Suntory and Toyota International Centres for Economics and Related Disciplines (STICERD)",
-   "track": "Postdoc/Visiting",
-   "dl": "2027-01-15",
-   "days": 44,
-   "posted": "2026-12-01",
-   "f": 2,
-   "g": 3,
-   "flag": "",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/13093"
-  },
-  {
-   "id": "joe:111478646",
-   "inst": "International Monetary Fund",
-   "title": "Economist",
-   "unit": "Regional Office for Asia and the Pacific (OAP)",
-   "track": "Policy/Gov",
-   "dl": "2027-01-31",
-   "days": 60,
-   "posted": "2026-12-01",
-   "f": 3,
-   "g": 4,
-   "flag": "",
-   "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478646"
-  },
-  {
-   "id": "joe:111478648",
-   "inst": "University of Pennsylvania",
-   "title": "Postdoctoral Fellowship (AI, Labor Markets, and Policy)",
-   "unit": "The School of Social Policy & Practice (SP2) and the Center for Climate Resilience (CCR)",
-   "track": "Adjunct",
-   "dl": "2027-03-31",
-   "days": 119,
-   "posted": "2026-12-01",
-   "f": 1,
-   "g": 1,
-   "flag": "",
-   "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478648"
-  },
-  {
-   "id": "joe:111478647",
-   "inst": "The American University in Cairo",
-   "title": "Assistant, Associate or Full Professor in Finance",
-   "unit": "",
-   "track": "Academic TT",
-   "dl": "2027-05-23",
-   "days": 172,
-   "posted": "2026-12-01",
-   "f": 3,
-   "g": 4,
-   "flag": "",
-   "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478647"
-  },
-  {
-   "id": "joe:111478649",
-   "inst": "The American University in Cairo",
-   "title": "Assistant, Associate or Full Professor in Finance",
-   "unit": "",
-   "track": "Academic TT",
-   "dl": "2027-05-23",
-   "days": 172,
-   "posted": "2026-12-01",
-   "f": 3,
-   "g": 4,
-   "flag": "",
-   "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478649"
-  },
-  {
-   "id": "joe:111478650",
-   "inst": "The American University in Cairo",
-   "title": "Assistant, Associate or Full Professor in Finance",
-   "unit": "",
-   "track": "Academic TT",
-   "dl": "2027-05-23",
-   "days": 172,
-   "posted": "2026-12-01",
-   "f": 3,
-   "g": 4,
-   "flag": "",
-   "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478650"
-  }
- ],
- "changed": [
-  {
-   "id": "ejm:13040",
-   "inst": "Ellison Institute of Technology",
-   "title": "Postdoctoral Researcher/Research Economist",
-   "unit": "Ellison Institute of Technology",
-   "track": "Postdoc/Visiting",
-   "dl": "2026-12-20",
-   "days": 18,
-   "posted": "2026-11-24",
-   "f": 1,
-   "g": 3,
-   "flag": "",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/13040",
-   "moved": [
-    {
-     "field": "deadline",
-     "from": "2026-11-30",
-     "to": "2026-12-20"
-    }
-   ]
-  },
-  {
-   "id": "joe:111478625",
-   "inst": "Ellison Institute Technology, Oxford",
-   "title": "Postdoctoral Researcher/Research Economist AI & Robotics",
-   "unit": "AI and Robotics",
-   "track": "Private sector",
-   "dl": "2026-12-20",
-   "days": 18,
-   "posted": "2026-11-20",
-   "f": 2,
-   "g": 3,
-   "flag": "",
-   "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478625",
-   "moved": [
-    {
-     "field": "deadline",
-     "from": "2026-11-30",
-     "to": "2026-12-20"
-    }
-   ]
-  },
-  {
-   "id": "joe:111477924",
-   "inst": "University of Hawaii at M\u0101noa",
-   "title": "Assistant Professor (Geoeconomics)",
-   "unit": "Department of Economics",
-   "track": "Academic TT",
-   "dl": "2027-01-30",
-   "days": 59,
-   "posted": "2026-09-24",
-   "f": 1,
-   "g": 2,
-   "flag": "",
-   "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477924",
-   "moved": [
-    {
-     "field": "deadline",
-     "from": "2026-11-30",
-     "to": "2027-01-30"
-    }
-   ]
-  },
-  {
-   "id": "joe:111478628",
-   "inst": "University of Rochester",
-   "title": "Postdoctoral Associate",
-   "unit": "",
-   "track": "Postdoc/Visiting",
-   "dl": "2027-01-31",
-   "days": 60,
-   "posted": "2026-11-30",
-   "f": 1,
-   "g": 1,
-   "flag": "check",
-   "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478628",
-   "moved": [
-    {
-     "field": "deadline",
-     "from": "2026-12-15",
-     "to": "2027-01-31"
-    },
-    {
-     "field": "title",
-     "from": "Postdoctoral Associate \u2013 Economics of Education",
-     "to": "Postdoctoral Associate"
-    }
-   ]
-  }
- ],
+ "new": [],
+ "changed": [],
  "withdrawn": [
   {
-   "id": "joe:111478417",
-   "inst": "Federal Reserve Bank of Richmond",
-   "title": "Economist",
-   "dl": "2026-11-27",
+   "id": "joe:111478305",
+   "inst": "Stanford University",
+   "title": "Shorenstein Postdoctoral Fellowship on Contemporary Asia 2027-2028",
+   "dl": "2026-12-01",
    "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478417"
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478305"
   },
   {
-   "id": "joe:111477672",
-   "inst": "Harvard Business School",
-   "title": "Tenure-Track Position in Technology and Operations Management",
-   "dl": "2026-11-29",
+   "id": "joe:111478336",
+   "inst": "ZEW \u2013 Leibniz Centre for European Economic Research",
+   "title": "Postdoc with Tenure Option, Social Insurance",
+   "dl": "2026-11-30",
    "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477672"
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478336"
   },
   {
-   "id": "ejm:12577",
-   "inst": "Princeton University",
+   "id": "joe:111478575",
+   "inst": "The Chinese University of Hong Kong",
+   "title": "Professor(s)/ Associate Professor(s)/ Assistant Professor(s)",
+   "dl": "2026-11-30",
+   "src": "joe",
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478575"
+  },
+  {
+   "id": "joe:111478383",
+   "inst": "Korea Information Society Development Institute(KISDI)",
+   "title": "Associate Fellow",
+   "dl": "2026-11-30",
+   "src": "joe",
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478383"
+  },
+  {
+   "id": "joe:111478306",
+   "inst": "Stanford University",
+   "title": "Asia Health Policy Postdoctoral Fellow, 2027-2028",
+   "dl": "2026-12-01",
+   "src": "joe",
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478306"
+  },
+  {
+   "id": "joe:111478367",
+   "inst": "Stanford University",
+   "title": "Postdoctoral Fellowship",
+   "dl": "2026-12-01",
+   "src": "joe",
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478367"
+  },
+  {
+   "id": "joe:111478307",
+   "inst": "Southern Illinois University at Carbondale",
    "title": "Assistant Professor - Economics",
    "dl": "2026-12-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12577"
-  },
-  {
-   "id": "joe:111478414",
-   "inst": "Inter-American Development Bank",
-   "title": "Development Effectiveness and Impact Evaluation Consultant",
-   "dl": "2026-11-13",
    "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478414"
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478307"
   },
   {
-   "id": "ejm:12622",
-   "inst": "Charles River Associates",
-   "title": "Senior Associate (North America)",
-   "dl": "2026-11-06",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12622"
-  },
-  {
-   "id": "ejm:12862",
-   "inst": "University of Toronto",
-   "title": "Assistant Professor \u2013 Global Economics",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12862"
-  },
-  {
-   "id": "ejm:12752",
-   "inst": "Univers\u00edt\u00e9 de Montr\u00e9al",
-   "title": "Assistant/Associate/Full Professor, Dept. of Applied Economics, HEC Montr\u00e9al",
+   "id": "joe:111478077",
+   "inst": "Federal Reserve Bank of Kansas City",
+   "title": "Economist",
    "dl": "2026-12-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12752"
-  },
-  {
-   "id": "ejm:12960",
-   "inst": "University of Oxford",
-   "title": "Associate Professorship in Economics",
-   "dl": "2026-11-13",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12960"
-  },
-  {
-   "id": "ejm:12939",
-   "inst": "University of Manchester",
-   "title": "Junior Faculty Positions in Economics",
-   "dl": "2026-11-27",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12939"
-  },
-  {
-   "id": "ejm:12888",
-   "inst": "University of Leicester",
-   "title": "Lecturer (Assistant Professor) in Economics",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12888"
-  },
-  {
-   "id": "ejm:12910",
-   "inst": "University of Liverpool",
-   "title": "Lecturer (Assistant Professor) in Economics",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12910"
-  },
-  {
-   "id": "ejm:12737",
-   "inst": "Universidade Nova de Lisboa",
-   "title": "Economics Professor at Nova School of Business and Economics",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12737"
-  },
-  {
-   "id": "ejm:12891",
-   "inst": "ZEW - Leibniz Centre for European Economic Research",
-   "title": "Up to a 6-Year Postdoc with Tenure Option (f/m/d, 100%) Social Insurance",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12891"
-  },
-  {
-   "id": "ejm:12985",
-   "inst": "University of Oslo",
-   "title": "Postdoctoral Scholar in Economics",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12985"
-  },
-  {
-   "id": "ejm:12894",
-   "inst": "Norwegian School of Economics (NHH)",
-   "title": "Postdoctoral positions in Labour Economics",
-   "dl": "2026-12-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12894"
-  },
-  {
-   "id": "ejm:12951",
-   "inst": "INSEAD",
-   "title": "Post-Doctoral Researcher",
-   "dl": "2026-12-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12951"
-  },
-  {
-   "id": "ejm:12723",
-   "inst": "Charles River Associates",
-   "title": "Senior Associate/Antitrust & Competition Economics (Europe)",
-   "dl": "2026-11-06",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12723"
-  },
-  {
-   "id": "ejm:12759",
-   "inst": "TED University",
-   "title": "Tenure Track Position",
-   "dl": "2026-11-15",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12759"
-  },
-  {
-   "id": "ejm:12581",
-   "inst": "University of Hong Kong",
-   "title": "Tenure-Track Professor/Associate Professor/Assistant Professor (several posts)",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12581"
-  },
-  {
-   "id": "ejm:12596",
-   "inst": "City University of Hong Kong",
-   "title": "Chair Professor/Professor/Associate Professor/Assistant Professor (Economics)",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12596"
-  },
-  {
-   "id": "ejm:12802",
-   "inst": "Bilkent University",
-   "title": "Department of Economics (Tenure Track Position)",
-   "dl": "2026-12-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12802"
-  },
-  {
-   "id": "ejm:12205",
-   "inst": "Plaksha University",
-   "title": "Faculty of Economics at Plaksha University, India",
-   "dl": "2026-12-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12205"
-  },
-  {
-   "id": "ejm:12780",
-   "inst": "Zayed University",
-   "title": "Assistant/Associate/Full Professor - Economics",
-   "dl": "2026-12-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12780"
-  },
-  {
-   "id": "ejm:12745",
-   "inst": "Korea Institute of Public Finance (KIPF)",
-   "title": "[KIPF] Research FeIIow",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12745"
-  },
-  {
-   "id": "ejm:12749",
-   "inst": "Massachusetts Institute of Technology",
-   "title": "Postdoctoral Associate, Charter Schools",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12749"
-  },
-  {
-   "id": "ejm:12751",
-   "inst": "Massachusetts Institute of Technology",
-   "title": "Postdoctoral Associate, AI in Education",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12751"
-  },
-  {
-   "id": "ejm:12890",
-   "inst": "Norwegian School of Economics (NHH)",
-   "title": "Assistant/Associate Professor (tenure-track) in Microeconomics",
-   "dl": "2026-12-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12890"
-  },
-  {
-   "id": "ejm:12893",
-   "inst": "Norwegian School of Economics (NHH)",
-   "title": "Assistant/Associate Professor (tenure-track) in Behavioral Economics",
-   "dl": "2026-12-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12893"
-  },
-  {
-   "id": "ejm:12812",
-   "inst": "Universit\u00e0 degli Studi di Padova",
-   "title": "Postdoctoral Researcher in Economics",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12812"
-  },
-  {
-   "id": "ejm:12900",
-   "inst": "Bocconi University",
-   "title": "1 Post-Doc Researcher - Department of Economics - Universit\u00e0 Bocconi",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12900"
-  },
-  {
-   "id": "ejm:12895",
-   "inst": "Norwegian School of Economics (NHH)",
-   "title": "Postdoctoral position in Behavioral and Experimental Economics",
-   "dl": "2026-12-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12895"
-  },
-  {
-   "id": "ejm:12651",
-   "inst": "Cornell University",
-   "title": "Assistant Professor in International Trade",
-   "dl": "2026-11-07",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12651"
-  },
-  {
-   "id": "ejm:12878",
-   "inst": "Cornell University",
-   "title": "Professor of Practice, Applied Economics and Policy Area",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12878"
-  },
-  {
-   "id": "ejm:12591",
-   "inst": "Marist College",
-   "title": "Assistant Professor of Economics",
-   "dl": "2026-12-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12591"
-  },
-  {
-   "id": "ejm:12903",
-   "inst": "Stony Brook University (SUNY)",
-   "title": "Assistant Professor (Tenure Track) in Environmental and Resource Economics",
-   "dl": "2026-12-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12903"
-  },
-  {
-   "id": "ejm:12963",
-   "inst": "Universit\u00e9 du Qu\u00e9bec \u00e0 Montr\u00e9al (UQAM)",
-   "title": "Tenure-Track Professor Positions in Corporate finance and Investments",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12963"
-  },
-  {
-   "id": "ejm:12763",
-   "inst": "Northwestern University",
-   "title": "Postdoctoral Fellow in Global Entrepreneurship",
-   "dl": "2026-12-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12763"
-  },
-  {
-   "id": "ejm:12575",
-   "inst": "\u00c9cole Polytechnique F\u00e9d\u00e9rale de Lausanne",
-   "title": "Faculty Positions in Finance",
-   "dl": "2026-11-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12575"
-  },
-  {
-   "id": "ejm:12813",
-   "inst": "University of Liverpool",
-   "title": "Professor in Macroeconomics",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12813"
-  },
-  {
-   "id": "ejm:12999",
-   "inst": "University of Exeter",
-   "title": "Lecturer/Senior Lecturer (Assistant Professor) - Environmental Economics",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12999"
-  },
-  {
-   "id": "joe:111478557",
-   "inst": "University College London",
-   "title": "Research Fellow",
-   "dl": "2026-11-30",
    "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478557"
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478077"
   },
   {
-   "id": "ejm:12898",
-   "inst": "Norwegian School of Economics (NHH)",
-   "title": "Researcher in Empirical Industrial Organization",
-   "dl": "2026-12-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12898"
-  },
-  {
-   "id": "ejm:12494",
-   "inst": "Asia School of Business",
-   "title": "Faculty Positions in Economics, AI & Data Analytics",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12494"
-  },
-  {
-   "id": "ejm:12811",
-   "inst": "Indian Institute of Management Bangalore",
-   "title": "Faculty Positions in Economics, Indian Institute of Management Bangalore",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12811"
-  },
-  {
-   "id": "ejm:12652",
-   "inst": "Hebrew University of Jerusalem",
-   "title": "Tenure track faculty position",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12652"
-  },
-  {
-   "id": "ejm:12954",
-   "inst": "Nazarbayev University",
-   "title": "Assistant Professor of Economics",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12954"
-  },
-  {
-   "id": "ejm:12959",
-   "inst": "Macquarie University",
-   "title": "Postdoctoral Research Fellow",
-   "dl": "2026-11-29",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12959"
-  },
-  {
-   "id": "ejm:12861",
-   "inst": "University of Toronto",
-   "title": "Associate Professor / Professor, Global Economics",
-   "dl": "2026-11-30",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12861"
-  },
-  {
-   "id": "ejm:12658",
-   "inst": "Cornell University",
-   "title": "Associate or Full Professor in Industrial Organization",
-   "dl": "2026-11-07",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12658"
-  },
-  {
-   "id": "joe:111477653",
-   "inst": "Stanford University",
-   "title": "Faculty Appointment in Korean Studies",
-   "dl": "2026-11-30",
-   "src": "joe",
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477653"
-  },
-  {
-   "id": "ejm:12550",
-   "inst": "University of Utah",
-   "title": "Associate Professor/Professor in Quantitative Analysis of Markets and Organizati",
-   "dl": "2026-08-23",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12550"
-  },
-  {
-   "id": "ejm:12726",
-   "inst": "Vienna University of Economics and Business",
-   "title": "Assistant Professor (tenure track) in Finance",
-   "dl": "2026-11-16",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12726"
-  },
-  {
-   "id": "ejm:12797",
+   "id": "joe:111478215",
    "inst": "Technical University of Denmark",
    "title": "Full Professor (chair) in Climate and Environmental Economics",
    "dl": "2026-12-01",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12797"
+   "src": "joe",
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478215"
   }
  ],
  "closing_soon": [
