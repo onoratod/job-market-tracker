@@ -7,7 +7,7 @@
    "last_seen": "2026-12-08"
   },
   "joe": {
-   "count": 837,
+   "count": 847,
    "last_seen": "2026-12-08"
   }
  },
@@ -379,6 +379,16 @@
    "st": "New York",
    "city": "New York",
    "start": ""
+  },
+  "joe:111478706": {
+   "fingerprint": "bcdd63fb201d4f80",
+   "src": "joe",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "deadline": "2027-01-01",
+   "posted": "2026-12-08",
+   "title": "Assistant Professor",
+   "inst": "California State University, Northridge"
   },
   "joe:111477826": {
    "fingerprint": "7267132447f91e74",
@@ -2979,7 +2989,7 @@
    "start": ""
   },
   "ejm:12994": {
-   "fingerprint": "d1840840f45fedeb",
+   "fingerprint": "6a288849a9861b13",
    "src": "ejm",
    "first_seen": "2026-11-07",
    "last_seen": "2026-12-08",
@@ -4078,6 +4088,16 @@
    "title": "Tenure-track Assistant/Associate Professor in Microeconomics",
    "inst": "Nanyang Technological University, Singapore"
   },
+  "joe:111478661": {
+   "fingerprint": "4811cf6af2bec281",
+   "src": "joe",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "deadline": "2026-12-01",
+   "posted": "2026-12-08",
+   "title": "Tenured/Tenure-Track Position in Economics",
+   "inst": "NYU Shanghai"
+  },
   "joe:111478528": {
    "fingerprint": "6b9ea99c1abab566",
    "src": "joe",
@@ -4796,6 +4816,26 @@
    "title": "Open Rank Faculty Position (Assistant/Associate/Full Professor)",
    "inst": "National Chengchi University"
   },
+  "joe:111478671": {
+   "fingerprint": "b53c8a9c58a9cd6b",
+   "src": "joe",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "deadline": "2027-03-31",
+   "posted": "2026-12-08",
+   "title": "Assistant Professor",
+   "inst": "Shanghai University of Finance and Economics"
+  },
+  "joe:111478680": {
+   "fingerprint": "4cec030a6a5244d5",
+   "src": "joe",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "deadline": "2027-03-31",
+   "posted": "2026-12-08",
+   "title": "Assistant Professor",
+   "inst": "Southwestern University of Finance and Economics"
+  },
   "ejm:12728": {
    "fingerprint": "c67cead899285eed",
    "src": "ejm",
@@ -4897,6 +4937,16 @@
    "posted": "2026-11-17",
    "title": "Full-Time Assistant Professor, Associate Professor, and Full Professor (Tenure Track, Tenured, or Permanent)",
    "inst": "Southwestern University of Finance and Economics (SWUFE)"
+  },
+  "joe:111478657": {
+   "fingerprint": "3054dfd5feb2a032",
+   "src": "joe",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "deadline": "2027-12-31",
+   "posted": "2026-12-08",
+   "title": "Professor, Associate Professor, Assistant Professor",
+   "inst": "ShanghaiTech University"
   },
   "joe:111478334": {
    "fingerprint": "3e7a3fb85a9ba2e2",
@@ -6638,16 +6688,6 @@
    "title": "Three Assistant Professorships",
    "inst": "University of Mannheim"
   },
-  "joe:111478439": {
-   "fingerprint": "7f2ba8639e0acca5",
-   "src": "joe",
-   "first_seen": "2026-10-30",
-   "last_seen": "2026-12-08",
-   "deadline": "2026-12-07",
-   "posted": "2026-10-30",
-   "title": "Assistant Professor - Economics",
-   "inst": "London Business School"
-  },
   "ejm:12748": {
    "fingerprint": "ad04855cfe9621f0",
    "src": "ejm",
@@ -7072,6 +7112,16 @@
    "city": "Yerevan",
    "start": ""
   },
+  "joe:111478666": {
+   "fingerprint": "330d4dbf84a67c92",
+   "src": "joe",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "deadline": "2026-12-31",
+   "posted": "2026-12-08",
+   "title": "Assistant Professor",
+   "inst": "NanKai University"
+  },
   "joe:111478398": {
    "fingerprint": "d2337e0a56a9f3d7",
    "src": "joe",
@@ -7081,6 +7131,16 @@
    "posted": "2026-10-30",
    "title": "Assistant Professor / Associate Professor / Professor",
    "inst": "Renmin University of China"
+  },
+  "joe:111478669": {
+   "fingerprint": "747d29d4b392b6cc",
+   "src": "joe",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "deadline": "2027-01-15",
+   "posted": "2026-12-08",
+   "title": "Assistant Professor",
+   "inst": "Indraprastha Institute of Information Technology Delhi"
   },
   "joe:111478088": {
    "fingerprint": "c1a95abe9261ec33",
@@ -9396,6 +9456,26 @@
    "city": "Toronto",
    "start": ""
   },
+  "joe:111478683": {
+   "fingerprint": "facfb3c3d6c5a71e",
+   "src": "joe",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "deadline": "2027-01-17",
+   "posted": "2026-12-08",
+   "title": "Department of Economics (Term- 1 to 3 year, Start Fall 2027)",
+   "inst": "Grinnell College"
+  },
+  "joe:111478682": {
+   "fingerprint": "f64abc3c5802f87f",
+   "src": "joe",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "deadline": "2027-01-17",
+   "posted": "2026-12-08",
+   "title": "Department of Economics- 1-year Term Position (Start Fall 2027)",
+   "inst": "Grinnell College"
+  },
   "joe:111478676": {
    "fingerprint": "387f620d89d9edb5",
    "src": "joe",
@@ -9691,6 +9771,26 @@
    "posted": "2026-09-25",
    "title": "Lead Economist, Editorial",
    "inst": "Wealthfront"
+  },
+  "joe:111478689": {
+   "fingerprint": "f077c1a225d97ee4",
+   "src": "joe",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "deadline": "2027-02-28",
+   "posted": "2026-12-08",
+   "title": "Internship in Strategy Research (PhD)",
+   "inst": "Dimensional Fund Advisors"
+  },
+  "joe:111478690": {
+   "fingerprint": "9b12dd9f63ae2ef6",
+   "src": "joe",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "deadline": "2027-06-30",
+   "posted": "2026-12-08",
+   "title": "Researcher",
+   "inst": "Dimensional Fund Advisors"
   },
   "joe:111477878": {
    "fingerprint": "5b0ca5708ae22d1e",
@@ -10043,6 +10143,16 @@
    "st": "",
    "city": "Luxembourg",
    "start": ""
+  },
+  "joe:111478681": {
+   "fingerprint": "f7df30fd60456a5f",
+   "src": "joe",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "deadline": "2027-01-04",
+   "posted": "2026-12-08",
+   "title": "Lecturer/Assistant Professor (above the bar) in Environmental Economics and Policy - 020271",
+   "inst": "University College Dublin"
   },
   "ejm:13098": {
    "fingerprint": "b93efb2bdc89a4f1",
@@ -11509,16 +11619,6 @@
    "posted": "2026-10-23",
    "title": "Associate or Full Professor - Chair of Department of Economics",
    "inst": "University of Florida"
-  },
-  "joe:111478139": {
-   "fingerprint": "a3052b3580830db6",
-   "src": "joe",
-   "first_seen": "2026-10-14",
-   "last_seen": "2026-12-08",
-   "deadline": "2026-12-06",
-   "posted": "2026-10-14",
-   "title": "Full Professor (W3) of Household Finance",
-   "inst": "University of Hohenheim"
   },
   "joe:111477738": {
    "fingerprint": "76c54ada05bfe8ac",
