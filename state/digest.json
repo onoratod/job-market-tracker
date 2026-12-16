@@ -6,137 +6,150 @@
  "counts": {
   "total": 1084,
   "new": 4,
-  "changed": 0,
-  "withdrawn": 8,
+  "changed": 2,
+  "withdrawn": 4,
   "closing_soon": 37
  },
  "new": [
   {
-   "id": "ejm:13118",
-   "inst": "CEMFI",
-   "title": "2026-M Postdoctoral Scholar",
-   "unit": "CEMFI",
-   "track": "Postdoc/Visiting",
-   "dl": "2027-01-15",
-   "days": 30,
+   "id": "joe:111478719",
+   "inst": "Colorado State University",
+   "title": "Department Head and Professor",
+   "unit": "Dept. of Agricultural and Resource Economics",
+   "track": "Academic TT",
+   "dl": "2027-01-12",
+   "days": 27,
    "posted": "2026-12-16",
    "f": 1,
-   "g": 3,
+   "g": 2,
    "flag": "check",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/13118"
+   "src": "joe",
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478719"
   },
   {
-   "id": "ejm:13116",
-   "inst": "Aalto University",
-   "title": "Postdoctoral position in energy and environmental economics",
-   "unit": "Department of Economics",
-   "track": "Postdoc/Visiting",
-   "dl": "2027-01-31",
-   "days": 46,
+   "id": "joe:111478713",
+   "inst": "Zhejiang University",
+   "title": "Assistant Professor/Associate Professor/ Full Professor/ Postdoc",
+   "unit": "Department of Agricultural Economics and Management, School of Public Affairs",
+   "track": "Academic TT",
+   "dl": "2027-02-15",
+   "days": 61,
    "posted": "2026-12-16",
    "f": 1,
-   "g": 3,
+   "g": 4,
    "flag": "",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/13116"
+   "src": "joe",
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478713"
   },
   {
-   "id": "ejm:13119",
-   "inst": "Unjournal",
-   "title": "Research Fellow, economics of AI and AI governance (part-time, remote)",
-   "unit": "Unjournal",
+   "id": "joe:111478743",
+   "inst": "University of Chicago",
+   "title": "Professor and Director",
+   "unit": "Climate Systems Engineering initiative (CSEi)",
+   "track": "Academic TT",
+   "dl": "2027-02-15",
+   "days": 61,
+   "posted": "2026-12-16",
+   "f": 1,
+   "g": 2,
+   "flag": "not-econ",
+   "src": "joe",
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478743"
+  },
+  {
+   "id": "ejm:13117",
+   "inst": "University of Bern",
+   "title": "Postdoctoral Researcher in Behavioral Economics",
+   "unit": "Department of Economics",
    "track": "Postdoc/Visiting",
    "dl": "2027-02-28",
    "days": 74,
    "posted": "2026-12-16",
+   "f": 2,
+   "g": 3,
+   "flag": "",
+   "src": "ejm",
+   "url": "https://econjobmarket.org/positions/13117"
+  }
+ ],
+ "changed": [
+  {
+   "id": "ejm:13073",
+   "inst": "New York University Shanghai",
+   "title": "Tenured/Tenure-Track Position in Economics",
+   "unit": "Various departments",
+   "track": "Academic TT",
+   "dl": "2026-12-31",
+   "days": 15,
+   "posted": "2026-12-01",
    "f": 1,
    "g": 4,
    "flag": "",
    "src": "ejm",
-   "url": "https://econjobmarket.org/positions/13119"
+   "url": "https://econjobmarket.org/positions/13073",
+   "moved": [
+    {
+     "field": "details",
+     "from": "",
+     "to": ""
+    }
+   ]
   },
   {
-   "id": "ejm:13111",
-   "inst": "University of Cyprus",
-   "title": "Academic positions at the rank of Lecturer or Assistant Professor",
-   "unit": "Department of Accounting and Finance",
-   "track": "Postdoc/Visiting",
-   "dl": "2027-03-01",
-   "days": 75,
-   "posted": "2026-12-15",
-   "f": 3,
+   "id": "joe:111478661",
+   "inst": "NYU Shanghai",
+   "title": "Tenured/Tenure-Track Position in Economics",
+   "unit": "Economics",
+   "track": "Academic TT",
+   "dl": "",
+   "days": null,
+   "posted": "2026-12-08",
+   "f": 1,
    "g": 4,
-   "flag": "not-econ",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/13111"
+   "flag": "",
+   "src": "joe",
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478661",
+   "moved": [
+    {
+     "field": "deadline",
+     "from": "2026-12-01",
+     "to": ""
+    }
+   ]
   }
  ],
- "changed": [],
  "withdrawn": [
   {
-   "id": "ejm:12835",
-   "inst": "Universit\u00e9 de Sherbrooke",
-   "title": "Assistant, associate or full professor",
-   "dl": "2026-11-25",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12835"
+   "id": "joe:111478245",
+   "inst": "Tulane University",
+   "title": "Visiting Faculty Fellow",
+   "dl": "2026-12-15",
+   "src": "joe",
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478245"
   },
   {
-   "id": "ejm:12793",
+   "id": "joe:111478328",
+   "inst": "RAND",
+   "title": "Economist",
+   "dl": "2026-11-16",
+   "src": "joe",
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478328"
+  },
+  {
+   "id": "joe:111478208",
    "inst": "Federal Reserve Bank of Dallas",
-   "title": "Federal Reserve Bank of Dallas",
+   "title": "Economists / Senior Economists",
    "dl": "2026-11-15",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12793"
+   "src": "joe",
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478208"
   },
   {
-   "id": "ejm:12919",
-   "inst": "Indian Institute of Management Bangalore",
-   "title": "IIMB Dorabji Tata School of Undergraduate Studies",
-   "dl": "2026-12-15",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12919"
-  },
-  {
-   "id": "ejm:12610",
-   "inst": "Australian National University",
-   "title": "Lecturer/Senior Lecturer in Economics",
-   "dl": "2026-12-15",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12610"
-  },
-  {
-   "id": "ejm:12940",
-   "inst": "University of Mannheim",
-   "title": "Two Postdoctoral Positions in Industrial Organization",
-   "dl": "2026-12-15",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12940"
-  },
-  {
-   "id": "ejm:12787",
-   "inst": "Cornell University",
-   "title": "Assistant Professor of Economics and Public Policy",
-   "dl": "2026-11-09",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12787"
-  },
-  {
-   "id": "ejm:12859",
-   "inst": "University of St Andrews",
-   "title": "Post-Doctoral Research Fellow in Climate- and Macroeconometrics",
-   "dl": "2026-12-15",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12859"
-  },
-  {
-   "id": "ejm:12955",
-   "inst": "University of Groningen",
-   "title": "Postdoctoral Researcher in Econometrics and Causal Inference",
-   "dl": "2026-12-15",
-   "src": "ejm",
-   "url": "https://econjobmarket.org/positions/12955"
+   "id": "joe:111478207",
+   "inst": "Federal Reserve Bank of Dallas",
+   "title": "Economist / Senior Economist",
+   "dl": "2026-11-15",
+   "src": "joe",
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478207"
   }
  ],
  "closing_soon": [

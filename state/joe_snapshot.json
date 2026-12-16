@@ -3,11 +3,11 @@
  "pulled": "2026-12-16",
  "sources": {
   "ejm": {
-   "count": 229,
+   "count": 230,
    "last_seen": "2026-12-16"
   },
   "joe": {
-   "count": 855,
+   "count": 854,
    "last_seen": "2026-12-16"
   }
  },
@@ -1838,6 +1838,16 @@
    "title": "Assistant, Associate or Full Professor of Economics",
    "inst": "Washington University in St. Louis"
   },
+  "joe:111478719": {
+   "fingerprint": "f92dde2cb9540a14",
+   "src": "joe",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "deadline": "2027-01-12",
+   "posted": "2026-12-16",
+   "title": "Department Head and Professor",
+   "inst": "Colorado State University"
+  },
   "joe:111478699": {
    "fingerprint": "c3990bba863caaf8",
    "src": "joe",
@@ -2195,16 +2205,6 @@
    "posted": "2026-09-24",
    "title": "Postdoctoral Research Fellow",
    "inst": "Northwestern University"
-  },
-  "joe:111478245": {
-   "fingerprint": "6a62c03970e93b20",
-   "src": "joe",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-12-16",
-   "deadline": "2026-12-15",
-   "posted": "2026-10-19",
-   "title": "Visiting Faculty Fellow",
-   "inst": "Tulane University"
   },
   "joe:111478320": {
    "fingerprint": "c07b1cbf61289468",
@@ -4020,16 +4020,6 @@
    "title": "Tenure-track Assistant/Associate Professor in Microeconomics",
    "inst": "Nanyang Technological University, Singapore"
   },
-  "joe:111478661": {
-   "fingerprint": "4811cf6af2bec281",
-   "src": "joe",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16",
-   "deadline": "2026-12-01",
-   "posted": "2026-12-08",
-   "title": "Tenured/Tenure-Track Position in Economics",
-   "inst": "NYU Shanghai"
-  },
   "joe:111478528": {
    "fingerprint": "6b9ea99c1abab566",
    "src": "joe",
@@ -4387,7 +4377,7 @@
    "start": ""
   },
   "ejm:13073": {
-   "fingerprint": "7edf239c8e75ead2",
+   "fingerprint": "0846da1e775d1a88",
    "src": "ejm",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-16",
@@ -4700,6 +4690,16 @@
    "city": "Abu Dhabi",
    "start": ""
   },
+  "joe:111478713": {
+   "fingerprint": "2af902833ef7dc25",
+   "src": "joe",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "deadline": "2027-02-15",
+   "posted": "2026-12-16",
+   "title": "Assistant Professor/Associate Professor/ Full Professor/ Postdoc",
+   "inst": "Zhejiang University"
+  },
   "joe:111478573": {
    "fingerprint": "f3dd82e82e66d2dc",
    "src": "joe",
@@ -4889,6 +4889,16 @@
    "posted": "2026-10-26",
    "title": "Full Professor/ Associate Professor/ Assistant Professor",
    "inst": "Fudan University"
+  },
+  "joe:111478661": {
+   "fingerprint": "6d3dd301d8529cc8",
+   "src": "joe",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-16",
+   "deadline": "",
+   "posted": "2026-12-08",
+   "title": "Tenured/Tenure-Track Position in Economics",
+   "inst": "NYU Shanghai"
   },
   "ejm:12410": {
    "fingerprint": "556566d640dad1cb",
@@ -5924,16 +5934,6 @@
    "title": "Senior Economist for Health",
    "inst": "Council of Economic Advisers"
   },
-  "joe:111478328": {
-   "fingerprint": "3557506a6e38c124",
-   "src": "joe",
-   "first_seen": "2026-10-26",
-   "last_seen": "2026-12-16",
-   "deadline": "2026-11-16",
-   "posted": "2026-10-26",
-   "title": "Economist",
-   "inst": "RAND"
-  },
   "joe:111478563": {
    "fingerprint": "867fe96dfc764643",
    "src": "joe",
@@ -6502,16 +6502,6 @@
    "title": "Quantitative Researcher/Economist - Public Health, Healthcare Evaluation, & Disability",
    "inst": "Mathematica, Inc."
   },
-  "joe:111478208": {
-   "fingerprint": "cd7e9afe4586dc13",
-   "src": "joe",
-   "first_seen": "2026-10-15",
-   "last_seen": "2026-12-16",
-   "deadline": "2026-11-15",
-   "posted": "2026-10-15",
-   "title": "Economists / Senior Economists",
-   "inst": "Federal Reserve Bank of Dallas"
-  },
   "joe:111477824": {
    "fingerprint": "69510b216fb98fa0",
    "src": "joe",
@@ -6864,6 +6854,20 @@
    "cc": "SWITZERLAND",
    "st": "",
    "city": "Brig",
+   "start": ""
+  },
+  "ejm:13117": {
+   "fingerprint": "545e5a932f2054d4",
+   "src": "ejm",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "deadline": "2027-02-28",
+   "posted": "2026-12-16",
+   "title": "Postdoctoral Researcher in Behavioral Economics",
+   "inst": "University of Bern",
+   "cc": "SWITZERLAND",
+   "st": "",
+   "city": "Bern",
    "start": ""
   },
   "ejm:13087": {
@@ -9564,16 +9568,6 @@
    "title": "Research Economist",
    "inst": "Federal Reserve Bank of Atlanta"
   },
-  "joe:111478207": {
-   "fingerprint": "87a6dff4cf6706e2",
-   "src": "joe",
-   "first_seen": "2026-10-15",
-   "last_seen": "2026-12-16",
-   "deadline": "2026-11-15",
-   "posted": "2026-10-15",
-   "title": "Economist / Senior Economist",
-   "inst": "Federal Reserve Bank of Dallas"
-  },
   "joe:111478590": {
    "fingerprint": "42f7bc3d0f66a5da",
    "src": "joe",
@@ -11221,6 +11215,16 @@
    "posted": "2026-08-01",
    "title": "Full Professor",
    "inst": "University of Notre Dame"
+  },
+  "joe:111478743": {
+   "fingerprint": "d82c8625bcc2ba7d",
+   "src": "joe",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "deadline": "2027-02-15",
+   "posted": "2026-12-16",
+   "title": "Professor and Director",
+   "inst": "University of Chicago"
   },
   "joe:111478045": {
    "fingerprint": "56e6a4ebc154633e",
